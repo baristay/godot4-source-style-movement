@@ -8,7 +8,8 @@ extends Control
 
 @onready var button_maps: Dictionary = {
 	$"PanelContainer/ScrollContainer/VBoxContainer/HBoxContainer2/Open Playground/TextureButton": "res://Maps/open_playground.tscn",
-	$"PanelContainer/ScrollContainer/VBoxContainer/HBoxContainer2/Movement Test/TextureButton": "res://Maps/movement_test.tscn"
+	$"PanelContainer/ScrollContainer/VBoxContainer/HBoxContainer2/Movement Test/TextureButton": "res://Maps/movement_test.tscn",
+	$"PanelContainer/ScrollContainer/VBoxContainer/HBoxContainer2/Surf Map/TextureButton": "res://Maps/surf.tscn",
 }
 
 func _ready():

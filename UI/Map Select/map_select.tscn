@@ -78,3 +78,21 @@ layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 20
 text = "Movement Test"
+
+[node name="Surf Map" type="VBoxContainer" parent="PanelContainer/ScrollContainer/VBoxContainer/HBoxContainer2" unique_id=1871168293]
+layout_mode = 2
+
+[node name="TextureButton" type="TextureButton" parent="PanelContainer/ScrollContainer/VBoxContainer/HBoxContainer2/Surf Map" unique_id=1865424083]
+custom_minimum_size = Vector2(200, 170)
+custom_maximum_size = Vector2(200, 200)
+layout_mode = 2
+texture_normal = ExtResource("6_4hfg3")
+ignore_texture_size = true
+stretch_mode = 6
+
+[node name="Label" type="Label" parent="PanelContainer/ScrollContainer/VBoxContainer/HBoxContainer2/Surf Map" unique_id=1733015554]
+custom_maximum_size = Vector2(-1, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 20
+text = "Surf Map"
