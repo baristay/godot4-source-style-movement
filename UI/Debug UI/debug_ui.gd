@@ -24,6 +24,9 @@ func _ready() -> void:
 
 
 func _on_speed_changed(_velocity: Vector3, _position: Vector3, is_in_air: bool, delta: float) -> void:
+	if not is_visible_in_tree():
+		return
+
 	_position /= config.HU_TO_M
 	var rotationf = asin(clamp((config.air_acceleration * config.air_wish_speed * delta) / Vector2(_velocity.x, _velocity.z).length(), -1.0, 1.0)) / delta
 	rotationf = 0.0 if !is_in_air else rotationf
@@ -35,6 +38,9 @@ func _on_speed_changed(_velocity: Vector3, _position: Vector3, is_in_air: bool, 
 
 
 func _on_start_position_saved() -> void:
+	if not is_visible_in_tree():
+		return
+
 	if _spawn_label_tween and _spawn_label_tween.is_valid():
 		_spawn_label_tween.kill()
 

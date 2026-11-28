@@ -34,6 +34,8 @@ const PROPERTY_MAP := {
 @onready var autobunny = $"PanelContainer/MarginContainer/VBoxContainer/Customisation/Bunny Buffer/CheckBox"
 @onready var bunny_buffer_s = $"PanelContainer/MarginContainer/VBoxContainer/Customisation/Bunny Buffer/Spinbox"
 @onready var bunny_buffer_h = $"PanelContainer/MarginContainer/VBoxContainer/Customisation/Bunny Buffer/HSlider"
+@onready var disable_debug_ui: CheckBox = $PanelContainer2/MarginContainer/VBoxContainer/HBoxContainer/CheckBox
+@onready var debug_ui := get_node_or_null("../Debug UI") as Control
 
 signal reset_pressed()
 
@@ -62,8 +64,15 @@ func _ready():
 	default_btn.focus_mode = Control.FOCUS_NONE
 	reset_btn.focus_mode = Control.FOCUS_NONE
 	autobunny.focus_mode = Control.FOCUS_NONE
+	disable_debug_ui.toggled.connect(_on_disable_debug_ui_toggled)
+	_on_disable_debug_ui_toggled(disable_debug_ui.button_pressed)
 	
 	_sync_ui_from_config($PanelContainer)
+
+
+func _on_disable_debug_ui_toggled(disabled: bool) -> void:
+	if debug_ui:
+		debug_ui.visible = not disabled
 
 
 func _on_reset():

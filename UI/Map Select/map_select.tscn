@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c2x5n44xmawdu"]
 
 [ext_resource type="Script" uid="uid://bwham6lsncxsy" path="res://UI/Map Select/map_select.gd" id="1_krt2c"]
+[ext_resource type="Texture2D" uid="uid://dvqybxtqi83c" path="res://Textures/Map Icons/surf_icon.png" id="4_2ssil"]
 [ext_resource type="Texture2D" uid="uid://h03qp0yuvw51" path="res://Textures/Map Icons/open_playground_icon.jpeg" id="5_vj06o"]
 [ext_resource type="Texture2D" uid="uid://c775irv14scqe" path="res://Textures/Map Icons/movement_test_icon.jpeg" id="6_4hfg3"]
 
@@ -86,7 +87,7 @@ layout_mode = 2
 custom_minimum_size = Vector2(200, 170)
 custom_maximum_size = Vector2(200, 200)
 layout_mode = 2
-texture_normal = ExtResource("6_4hfg3")
+texture_normal = ExtResource("4_2ssil")
 ignore_texture_size = true
 stretch_mode = 6
 

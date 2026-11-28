@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dwwyqv5eutpj4"]
 
 [ext_resource type="Material" uid="uid://dlq74hicputhy" path="res://Textures/Materials/gray_devtext.tres" id="1_p7eu7"]
+[ext_resource type="PackedScene" uid="uid://csg1k32wrj18r" path="res://UI/in_game_ui.tscn" id="2_fqnmw"]
 [ext_resource type="PackedScene" uid="uid://oea2uyph2jxn" path="res://Player/Character.tscn" id="2_u8i5a"]
 [ext_resource type="Material" uid="uid://dmnpfag2758j5" path="res://Textures/Materials/new_standard_material_3d.tres" id="4_u8i5a"]
 
@@ -62,7 +63,6 @@ point_count = 2
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_u8i5a"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
-ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 
 [sub_resource type="Sky" id="Sky_fqnmw"]
 sky_material = SubResource("ProceduralSkyMaterial_u8i5a")
@@ -70,12 +70,17 @@ sky_material = SubResource("ProceduralSkyMaterial_u8i5a")
 [sub_resource type="Environment" id="Environment_vxv1h"]
 background_mode = 2
 sky = SubResource("Sky_fqnmw")
+ambient_light_source = 2
+ambient_light_color = Color(0.5529556, 0.55295557, 0.55295557, 1)
+tonemap_white = 2.3
 glow_enabled = true
 
 [node name="Surf" type="Node3D" unique_id=1534674215]
 
 [node name="Player" parent="." unique_id=1158190790 instance=ExtResource("2_u8i5a")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+
+[node name="InGameUI" parent="." unique_id=2035084139 instance=ExtResource("2_fqnmw")]
 
 [node name="Walls" type="Node3D" parent="." unique_id=1026828796]
 
@@ -215,8 +220,8 @@ size = Vector3(18, 18, 93)
 material = ExtResource("1_p7eu7")
 
 [node name="CSGBox3D29" type="CSGBox3D" parent="Walls/CSGCombiner3D" unique_id=621542436]
-transform = Transform3D(1, 0, 0, 0, 0.92718387, -0.37460658, 0, 0.37460658, 0.92718387, 0, -62, 127.5)
-size = Vector3(67, 1, 156)
+transform = Transform3D(1, 0, 0, 0, 0.92718387, -0.37460658, 0, 0.37460658, 0.92718387, 0, -58.389423, 105.158)
+size = Vector3(67, 1, 124)
 material = ExtResource("1_p7eu7")
 
 [node name="CSGBox3D30" type="CSGBox3D" parent="Walls/CSGCombiner3D" unique_id=1780065675]
@@ -225,13 +230,13 @@ size = Vector3(1, 25, 198)
 material = ExtResource("1_p7eu7")
 
 [node name="CSGBox3D31" type="CSGBox3D" parent="Walls/CSGCombiner3D" unique_id=875108592]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33, -103, 87.5)
-size = Vector3(1, 84, 101)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33, -103, 101.5)
+size = Vector3(1, 84, 128)
 material = ExtResource("1_p7eu7")
 
 [node name="CSGBox3D32" type="CSGBox3D" parent="Walls/CSGCombiner3D" unique_id=1985207292]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33, -103, 87.5)
-size = Vector3(1, 84, 101)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33, -103, 101.5)
+size = Vector3(1, 84, 128)
 material = ExtResource("1_p7eu7")
 
 [node name="CSGBox3D21" type="CSGBox3D" parent="Walls/CSGCombiner3D" unique_id=2080884572]
@@ -240,8 +245,33 @@ size = Vector3(65, 67, 1)
 material = ExtResource("1_p7eu7")
 
 [node name="CSGBox3D25" type="CSGBox3D" parent="Walls/CSGCombiner3D" unique_id=1440655712]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -145.5, 100)
-size = Vector3(65, 1, 126)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -145.5, 166)
+size = Vector3(65, 1, 257)
+material = ExtResource("1_p7eu7")
+
+[node name="CSGBox3D33" type="CSGBox3D" parent="Walls/CSGCombiner3D" unique_id=1078375839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -81.5, 224)
+size = Vector3(65, 1, 123)
+material = ExtResource("1_p7eu7")
+
+[node name="CSGBox3D34" type="CSGBox3D" parent="Walls/CSGCombiner3D" unique_id=6526945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33, -113, 225.5)
+size = Vector3(1, 64, 120)
+material = ExtResource("1_p7eu7")
+
+[node name="CSGBox3D35" type="CSGBox3D" parent="Walls/CSGCombiner3D" unique_id=1699241739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33, -113, 225.5)
+size = Vector3(1, 64, 120)
+material = ExtResource("1_p7eu7")
+
+[node name="CSGBox3D36" type="CSGBox3D" parent="Walls/CSGCombiner3D" unique_id=889120030]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -113.5, 285)
+size = Vector3(65, 64, 1)
+material = ExtResource("1_p7eu7")
+
+[node name="CSGBox3D37" type="CSGBox3D" parent="Walls/CSGCombiner3D" unique_id=116417512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -103.5, 277)
+size = Vector3(65, 1, 15)
 material = ExtResource("1_p7eu7")
 
 [node name="CSGCombiner3D2" type="CSGCombiner3D" parent="Walls" unique_id=1679845899]
@@ -514,6 +544,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -73, 51)
 curve = SubResource("Curve3D_ks2mf")
 
 [node name="CSGPolygon3D" type="CSGPolygon3D" parent="Ramps/Path3D11" unique_id=1954706672]
+use_collision = true
 polygon = PackedVector2Array(0, -13.28, 0, 1, 15.415, 1)
 mode = 2
 path_node = NodePath("..")
@@ -533,6 +564,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -73, 51)
 curve = SubResource("Curve3D_ks2mf")
 
 [node name="CSGPolygon3D" type="CSGPolygon3D" parent="Ramps/Path3D12" unique_id=431674476]
+use_collision = true
 polygon = PackedVector2Array(0, 13.28, 0, 1, 15.415, 1)
 mode = 2
 path_node = NodePath("..")
@@ -548,6 +580,12 @@ path_joined = false
 material = ExtResource("4_u8i5a")
 
 [node name="Lights" type="Node3D" parent="." unique_id=1472764782]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Lights" unique_id=118405757]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+light_energy = 0.75
+shadow_enabled = true
+directional_shadow_max_distance = 850.0
 
 [node name="SpotLight3D" type="SpotLight3D" parent="Lights" unique_id=1222866370]
 transform = Transform3D(0.9981348, 0.020378422, -0.057546888, 0, 0.9426415, 0.33380687, 0.06104854, -0.33318424, 0.9408833, -19.16221, 14.696451, 15.842584)
@@ -575,6 +613,12 @@ spot_range = 4096.0
 spot_attenuation = 0.66
 spot_angle = 75.49
 spot_angle_attenuation = 0.0014703302
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="Lights" unique_id=24852301]
+transform = Transform3D(-0.96650636, 0.25000006, 0.05801268, 0.25000006, 0.8660254, 0.43301266, 0.05801274, 0.43301266, -0.8995191, 26.846281, -81, 30)
+spot_range = 4096.0
+spot_attenuation = 0.0
+spot_angle = 110.05
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1018533219]
 environment = SubResource("Environment_vxv1h")

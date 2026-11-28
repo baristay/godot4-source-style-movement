@@ -756,7 +756,7 @@ layout_mode = 1
 offset_left = 250.0
 offset_top = 26.38
 offset_right = 490.00055
-offset_bottom = 321.0
+offset_bottom = 368.0
 
 [node name="MarginContainer" type="MarginContainer" parent="PanelContainer2" unique_id=1513585471]
 custom_minimum_size = Vector2(209.4, 230)
@@ -807,3 +807,13 @@ text = "Set Start Position:  Q"
 [node name="Label10" type="Label" parent="PanelContainer2/MarginContainer/VBoxContainer" unique_id=830729023]
 layout_mode = 2
 text = "Toggle Menu:  ESC"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer2/MarginContainer/VBoxContainer" unique_id=295870973]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1638469851]
+layout_mode = 2
+text = "Disable Debug UI              "
+
+[node name="CheckBox" type="CheckBox" parent="PanelContainer2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1177865712]
+layout_mode = 2
