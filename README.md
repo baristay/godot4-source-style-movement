@@ -2,6 +2,8 @@
 
 A Source Engine–inspired first-person movement system built from scratch in Godot 4. Ground movement plays like **CS:GO**, air movement (bunny hopping & surfing) closely matches **CS:S**.
 
+![Surfing gameplay demo](docs/surf.gif)
+
 ## Quick Start
 
 1. Download the latest build from the [Releases](../../releases) page, **or** clone the repo and open it in **Godot 4.7**.
